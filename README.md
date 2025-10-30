@@ -1,4 +1,4 @@
-# Event Management System (26.10.2025)
+# Event Management System 
 SPA-приложение для управления мероприятиями.
 Создано на **React 18 + TypeScript + Webpack + MUI + FSD**.
 
